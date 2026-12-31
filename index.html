@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f4ed">
+  <meta name="description" content="A little birthday love letter for a very special mom.">
+  <title>With love, for Mom ♡</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f8f4ed'/%3E%3Cpath d='M32 49S9 35 13 23c4-12 16-10 19-1 3-9 15-11 19 1 4 12-19 26-19 26Z' fill='%23914455'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="flower" viewBox="0 0 40 40">
+        <g fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M20 17C8 5 16 0 20 10c4-10 12-5 0 7Zm3 3c12-12 17-4 7 0 10 4 5 12-7 0Zm-3 3c12 12 4 17 0 7-4 10-12 5 0-7Zm-3-3C5 32 0 24 10 20 0 16 5 8 17 20Z"/>
+          <circle cx="20" cy="20" r="3"/>
+        </g>
+      </symbol>
+      <symbol id="sprig" viewBox="0 0 180 380">
+        <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M82 373C67 292 132 239 87 160 65 121 62 69 85 18"/>
+          <path d="M84 319C43 310 25 285 31 259c29 9 47 28 53 60Zm8-45c43-12 63-39 56-68-31 14-51 37-56 68ZM99 226c-35-8-59-33-55-61 31 10 49 31 55 61Zm-9-63c41-6 62-29 59-56-31 7-53 27-59 56ZM71 113C35 98 25 75 34 52c26 12 36 34 37 61Zm0-28c32-11 49-32 42-54-26 10-41 29-42 54Z"/>
+          <path d="M82 319 31 259m61 15 56-68m-49 20-55-61m46-2 59-56m-78 6L34 52m37 33 42-54" opacity=".5"/>
+          <path d="M83 24c-15-17-9-25 1-13 9-14 15-7 0 13Z"/>
+        </g>
+      </symbol>
+      <symbol id="heart" viewBox="0 0 24 24">
+        <path d="M12 20.5S3 15 3 8.7A4.7 4.7 0 0 1 12 7a4.7 4.7 0 0 1 9 1.7c0 6.3-9 11.8-9 11.8Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-label="For Mom, back to the envelope">
+      <svg aria-hidden="true"><use href="#flower"/></svg>
+      <span>For Mom<span class="wordmark-dot">.</span></span>
+    </a>
+    <span class="header-note">A little love, just for you</span>
+    <button class="replay-button" id="replay" type="button" hidden>Back to the envelope <span aria-hidden="true">↗</span></button>
+  </header>
+
+  <main>
+    <section class="invitation" id="invitation" aria-labelledby="invitation-title">
+      <svg class="invitation-sprig sprig-left" aria-hidden="true"><use href="#sprig"/></svg>
+      <svg class="invitation-sprig sprig-right" aria-hidden="true"><use href="#sprig"/></svg>
+      <div class="invitation-copy">
+        <p class="eyebrow"><span></span> Something from the heart <span></span></p>
+        <h1 id="invitation-title">To my first home,<br><em>my forever light.</em></h1>
+        <p class="invitation-subtitle">A birthday wish for the most wonderful mom.</p>
+      </div>
+      <button class="envelope-button" id="open-card" type="button">
+        <span class="envelope" aria-hidden="true">
+          <span class="envelope-back"></span>
+          <span class="envelope-letter"><span>Happy Birthday,</span><em>Mom ♡</em></span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal"><svg><use href="#heart"/></svg></span>
+          <span class="envelope-address">Especially for you</span>
+        </span>
+        <span class="open-prompt">Tap the heart to open <span aria-hidden="true">↗</span></span>
+      </button>
+      <p class="invitation-bottom">A little card. A whole lot of love.</p>
+    </section>
+
+    <div id="birthday-card" hidden>
+      <section class="birthday-hero page-width" aria-labelledby="birthday-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Today is all about you</p>
+          <h1 id="birthday-title" tabindex="-1">Happy <br>Birthday,<br><em>Mom.</em><svg class="title-flower" aria-hidden="true"><use href="#flower"/></svg></h1>
+          <p class="hero-description">For the heart that gives so much.<br>For the love that feels like home.</p>
+          <a class="text-link" href="#letter">A little letter for you <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-photo">
+          <div class="portrait-frame"><img src="IMG-20250726-WA0000.jpg" width="1200" height="1600" alt="Mom looking beautiful in her red dress" fetchpriority="high"></div>
+          <svg class="portrait-sprig" aria-hidden="true"><use href="#sprig"/></svg>
+          <figcaption>Our forever sunshine <span aria-hidden="true">♡</span></figcaption>
+          <span class="photo-note" aria-hidden="true">so very loved</span>
+        </figure>
+        <span class="hero-side-note" aria-hidden="true">A beautiful heart. A beautiful life.</span>
+      </section>
+
+      <div class="love-divider" aria-hidden="true"><span></span><svg><use href="#flower"/></svg><span></span></div>
+
+      <section class="letter-section page-width" id="letter" aria-labelledby="letter-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Words from my heart</p>
+          <h2 id="letter-title">A million little things.<br><em>A lifetime of gratitude.</em></h2>
+        </div>
+        <article class="letter-paper reveal">
+          <span class="letter-corner corner-top" aria-hidden="true"></span>
+          <span class="letter-corner corner-bottom" aria-hidden="true"></span>
+          <svg class="letter-flower" aria-hidden="true"><use href="#flower"/></svg>
+          <p class="salutation">Happy Birthday, Mom!</p>
+          <div class="letter-body">
+            <p>Thank you for being such a bright light and a constant blessing in my life.</p>
+            <p>From your deep empathy and constant cheerfulness to your tireless hard work and amazing cooking, you care for us in a million ways every single day.</p>
+            <p>I’m endlessly thankful for your loving heart and everything you do.</p>
+            <p class="prayer">Praying that God continues to surround you with His peace, joy, and grace today and throughout the new year!</p>
+          </div>
+          <div class="signature"><span>With all my love, always</span><svg aria-hidden="true"><use href="#heart"/></svg></div>
+        </article>
+      </section>
+
+      <section class="memories-section" aria-labelledby="memories-title">
+        <div class="page-width">
+          <div class="memories-heading reveal"><div><p class="eyebrow">The moments we keep</p><h2 id="memories-title">Life is sweeter<br><em>with you in it.</em></h2></div><p>Some of my favorite memories<br>have you right there in them.</p></div>
+          <div class="memory-grid">
+            <figure class="memory memory-adventure reveal">
+              <div class="memory-image"><img src="IMG-20240719-WA0033.jpg" width="1200" height="1600" alt="A shared adventure in yellow ponchos at Niagara Falls" loading="lazy"></div>
+              <figcaption><span>A little adventure. A lot of love.</span><svg aria-hidden="true"><use href="#heart"/></svg></figcaption>
+            </figure>
+            <figure class="memory memory-together reveal">
+              <div class="memory-image"><img src="IMG-20251130-WA0000.jpg" width="1500" height="2000" alt="A sunny moment together, with Mom smiling beside me" loading="lazy"></div>
+              <figcaption><span>Together is a beautiful place to be.</span><svg aria-hidden="true"><use href="#heart"/></svg></figcaption>
+            </figure>
+          </div>
+          <svg class="memories-flower" aria-hidden="true"><use href="#flower"/></svg>
+        </div>
+      </section>
+
+      <section class="closing-section page-width reveal" aria-labelledby="closing-title">
+        <svg class="closing-sprig" aria-hidden="true"><use href="#sprig"/></svg>
+        <p class="eyebrow">Today, tomorrow & always</p>
+        <h2 id="closing-title">May this year be as beautiful <br><em>as the love you give.</em></h2>
+        <p>More peace. More joy. More moments that make you smile.</p>
+        <button class="surprise-button" id="surprise" type="button">One more little thing <svg aria-hidden="true"><use href="#heart"/></svg></button>
+      </section>
+
+      <footer class="site-footer page-width"><a class="wordmark" href="./"><svg aria-hidden="true"><use href="#flower"/></svg><span>For Mom<span class="wordmark-dot">.</span></span></a><span>Made with a heart full of gratitude.</span><span class="footer-love">Happy Birthday <span aria-hidden="true">♡</span></span></footer>
+    </div>
+  </main>
+
+  <dialog class="surprise-dialog" id="love-note" aria-labelledby="love-note-title">
+    <button class="dialog-close" id="close-note" type="button" aria-label="Close this little love note">×</button>
+    <svg class="big-heart" aria-hidden="true"><use href="#heart"/></svg>
+    <p class="eyebrow">In case you ever forget</p>
+    <h2 id="love-note-title">You are loved.<br><em>More than words can say.</em></h2>
+    <p>Thank you for being you, Mom.<br>That will always be more than enough.</p>
+    <span class="dialog-signoff">All my love, always ♡</span>
+  </dialog>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <noscript><style>.invitation{display:none}#birthday-card[hidden]{display:block!important}.reveal{opacity:1!important;transform:none!important}.surprise-button{display:none}</style><p class="noscript-note">Your birthday letter is just below. With love ♡</p></noscript>
+</body>
+</html>
+
